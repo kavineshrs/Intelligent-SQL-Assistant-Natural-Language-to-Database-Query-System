@@ -154,7 +154,7 @@ OPENAI_API_KEY=your_openai_api_key
 
 **Kavinesh R S**  
 Data Scientist & AI Developer  
-🌐 [LinkedIn](https://www.linkedin.com/in/thankabharathi) | ✨ [Portfolio](https://thankabharathi.vercel.app)
+🌐 [LinkedIn](https://www.linkedin.com/in/kavineshrs) | ✨ [Portfolio](https://kavinesh-portfolio.vercel.app)
 
 ---
 
