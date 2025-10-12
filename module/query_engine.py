@@ -23,8 +23,8 @@ def get_sql_query(user_query: str, schema_description: str) -> str:
     """)
 
     llm = ChatGroq(
-        groq_api_key=GROQ_API_KEY,
-        model_name=MODEL_NAME
+        api_key=GROQ_API_KEY,           # ✅ updated parameter
+        model="llama-3.1-8b-instant"    # ✅ modern Groq model
     )
 
     chain = prompt | llm | StrOutputParser()
